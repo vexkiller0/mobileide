@@ -1,0 +1,17 @@
+rootProject.name = "MobileIDE"
+
+include(":app")
+include(":core")
+include(":editor")
+include(":terminal")
+include(":filesystem")
+include(":workspace")
+include(":project")
+include(":plugins")
+include(":extensions")
+include(":marketplace")
+include(":debugger")
+include(":git")
+include(":gradle")
+include(":database")
+include(":security")
